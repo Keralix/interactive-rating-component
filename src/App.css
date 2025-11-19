@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+
+@theme { 
+    /*boje*/
+    --color-primary-1: hsl(25, 97%, 53%);  /*orange*/
+    --color-neutral-1: hsl(0, 100%, 100%); /*white*/
+    --color-neutral-2: hsl(217, 12%, 63%); /*gray-500*/
+    --color-neutral-3: hsl(213, 19%, 18%); /*gray-900*/
+    --color-neutral-4: hsl(216, 12%, 8%);  /*gray-950*/
+    /*font*/
+    --font-overpass: "Overpass",sans-serif;
+      --text-base: 15px;
+    /*layout*/
+    --breakpoint-mobile: 375px;
+    --breakpoint-desktop: 1440px;
+
+}
+
+@layer base {
+  html {
+    font-family: var(--font-overpass);
+    font-size: var(--text-base);
+  }
+  body {
+    @apply grid place-items-center min-h-screen bg-neutral-4;
+  }
+    h1, h2, h3, h4, h5, h6 {
+    @apply text-neutral-1 font-bold;
+  }
+}
